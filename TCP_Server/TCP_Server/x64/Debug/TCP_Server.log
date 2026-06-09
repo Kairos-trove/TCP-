@@ -1,0 +1,6 @@
+﻿  server.c
+E:\TCP_Server\server.c(41,39): warning C4267: “函数”: 从“size_t”转换到“int”，可能丢失数据
+E:\TCP_Server\server.c(84,9): warning C4267: “函数”: 从“size_t”转换到“int”，可能丢失数据
+E:\TCP_Server\server.c(91,13): warning C4267: “函数”: 从“size_t”转换到“int”，可能丢失数据
+E:\TCP_Server\server.c(97,9): warning C4267: “函数”: 从“size_t”转换到“int”，可能丢失数据
+  TCP_Server.vcxproj -> E:\TCP_Server\x64\Debug\TCP_Server.exe

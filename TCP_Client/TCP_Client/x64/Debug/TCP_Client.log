@@ -1,0 +1,4 @@
+﻿  TCP_Client.c
+E:\TCP_Client\TCP_Client.c(81,22): warning C4267: “函数”: 从“size_t”转换到“int”，可能丢失数据
+E:\TCP_Client\TCP_Client.c(98,29): warning C4267: “函数”: 从“size_t”转换到“int”，可能丢失数据
+  TCP_Client.vcxproj -> E:\TCP_Client\x64\Debug\TCP_Client.exe
